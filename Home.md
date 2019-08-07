@@ -1,8 +1,8 @@
-#Рассуждения по теме
+# Рассуждения по теме
 
 ## Реализация pub/sub.
 Будет интерфейс 
-`public interface Observed {
+`public interface Observed { \n
     void addObserver(Observer observer);
     void removeObserver(Observer observer);
     void notifyObservers();
