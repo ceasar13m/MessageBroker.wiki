@@ -33,14 +33,14 @@ public interface Observer {
 Есть интерфейс: 
 ```java
 public interface Mediator {
-    void handleEvent(int temp, int presser);
+    
 }
 ```
-
+Его реализации хранят в себе пользователей, подписчиков. Умеют рассылать сообщения, полученные от пользователей всем пользователям из списка. 
 
 Есть интерфейс: 
 ```java
 public interface Client {
-    void handleEvent(int temp, int presser);
+    
 }
 ```
