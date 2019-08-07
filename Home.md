@@ -2,11 +2,12 @@
 
 ## Реализация pub/sub.
 Будет интерфейс 
-`public interface Observed { \n
+```java
+public interface Observed { \n
     void addObserver(Observer observer);
     void removeObserver(Observer observer);
     void notifyObservers();
-}`
+}```
 
 Его реализациями будут конкретные "Публицисты". Классы, которые имплементят будут иметь хранилище своих подписчиков: (List/ HashMap/ ArrayList). Методы нужны, соответственно, для добавления, удаления и перебирания подписчиков.
 
